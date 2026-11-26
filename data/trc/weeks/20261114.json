@@ -1,0 +1,5631 @@
+{
+ "formatVersion": 1,
+ "week": "2026-11-14",
+ "source": "TRC 新刊図書オープンデータ",
+ "books": [
+  {
+   "isbn": "9784041163702",
+   "title": "のびーる社会日本の歴史年号",
+   "subtitle": "ごろあわせ175",
+   "volumeTitle": "",
+   "authors": [
+    "玉田久文 監修"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "角川まんが学習シリーズ T23"
+   ]
+  },
+  {
+   "isbn": "9784041180037",
+   "title": "創る庭 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "みかん氏 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "角川コミックス・エース"
+   ]
+  },
+  {
+   "isbn": "9784045002373",
+   "title": "好きだけちょうだい",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "内海ロング 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "B's LOVEY comics"
+   ]
+  },
+  {
+   "isbn": "9784045002960",
+   "title": "春のデジャヴに踊れ 2",
+   "subtitle": "Dance with spring déjà vu",
+   "volumeTitle": "",
+   "authors": [
+    "おどる 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "B's‐LOVEY COMICS"
+   ]
+  },
+  {
+   "isbn": "9784045003158",
+   "title": "一生童貞のままでいいって思ってた?",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "凪澤 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "B's LOVEY comics"
+   ]
+  },
+  {
+   "isbn": "9784045003240",
+   "title": "今際の際のファムファタール 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "文野紋 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビームコミックス"
+   ]
+  },
+  {
+   "isbn": "9784046600905",
+   "title": "売られた令嬢は最後の夜にヤリ逃げしました 1",
+   "subtitle": "平和に子育てしていると、迎えに来たのは激重王子様でした",
+   "volumeTitle": "",
+   "authors": [
+    "みやの真琴 漫画",
+    "やきいもほくほく 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046603111",
+   "title": "ラスボスの娘に転生したけど、死ぬ運命はお断りです 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "sumi 作画",
+    "つづみ 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046604880",
+   "title": "末っ子皇女殿下 10",
+   "subtitle": "THE BELOVED LITTLE PRINCESS",
+   "volumeTitle": "",
+   "authors": [
+    "Stonehead 漫画",
+    "SAHA 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046604897",
+   "title": "悪役のエンディングは死のみ 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "SUOL 漫画",
+    "GwonGyeoeul 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046605191",
+   "title": "忘れられた妃ですので 1",
+   "subtitle": "初恋の旦那様に贈るしあわせな再婚",
+   "volumeTitle": "",
+   "authors": [
+    "はてな 漫画",
+    "キムラましゅろう 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046605832",
+   "title": "完璧令嬢クラリーシャの輝きは逆境なんかじゃ曇らない 2",
+   "subtitle": "婚約破棄されても自力で幸せをつかめばよいのでは?",
+   "volumeTitle": "",
+   "authors": [
+    "葵ハカス 漫画",
+    "福山松江 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046606099",
+   "title": "帝国一の悪女に溺愛がとまりません! 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ペルラコット 作画",
+    "あじ 原案・脚本"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046606259",
+   "title": "エリートくんは愛がほしい!",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "桃尻ひばり 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "fleur comics"
+   ]
+  },
+  {
+   "isbn": "9784046606570",
+   "title": "だって望まれない番ですから 5",
+   "subtitle": "Unwanted Role,After All",
+   "volumeTitle": "",
+   "authors": [
+    "燦々サンゴ 著",
+    "一ノ瀬七喜 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046606587",
+   "title": "姉に婚約者と王位を奪われたので、捨てられた者同士慰め合っています。 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "波田ぱたこ 漫画",
+    "真白燈 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046606594",
+   "title": "義妹が聖女だからと婚約破棄されましたが、私は妖精の愛し子です 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "冬芽沙也 著",
+    "桜井ゆきな 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046606891",
+   "title": "転生したらポンコツメイドと呼ばれていました 2",
+   "subtitle": "前世のあれこれを持ち込みお屋敷改革します",
+   "volumeTitle": "",
+   "authors": [
+    "八木原白恋 漫画",
+    "紫陽凛 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046606945",
+   "title": "英国骨董店がらくた偽装結婚 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "れつな 著",
+    "浅名ゆうな 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046607072",
+   "title": "気まぐれな神の罰当たりな寵愛 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "大野誠 漫画",
+    "汐屋キトリ 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046607416",
+   "title": "悪役令嬢は王子の本性<溺愛>を知らない 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "西賀スオミ 漫画",
+    "霜月せつ 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046607430",
+   "title": "地味令嬢、しごでき皇妃になる! 1",
+   "subtitle": "契約婚のはずなのに冷血皇帝に溺愛されています",
+   "volumeTitle": "",
+   "authors": [
+    "naoto 漫画",
+    "遠都衣 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046607447",
+   "title": "演目、呪いの悪役令嬢 1",
+   "subtitle": "オモチャとして買われた私が完璧王子の唯一の依存先!?",
+   "volumeTitle": "",
+   "authors": [
+    "棚橋はなた 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046608260",
+   "title": "悪役令嬢に転生した私が、なぜか暴君侯爵に溺愛されてるんですけど 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "アナゴちん 著",
+    "夏目みや 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046608437",
+   "title": "婚約破棄され捨てられるらしいので、軍人令嬢はじめます 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "宇海みづ 著",
+    "雪 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046608444",
+   "title": "異世界転移したけど、王立学院で事務員やってます 3",
+   "subtitle": "平穏な日常、時々腹黒教授",
+   "volumeTitle": "",
+   "authors": [
+    "秦セロリ 作画",
+    "虎石幸子 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046608451",
+   "title": "ラスボス令息に殺される義姉ですが、彼を好きになってしまいました。 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "あるてぃ 漫画",
+    "かわい澄香 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046608604",
+   "title": "万能薬師はざまぁを企てない 4",
+   "subtitle": "辺境の地で新薬作りに励んでいるので、あなたたちを相手にする暇などありません!",
+   "volumeTitle": "",
+   "authors": [
+    "山本まと 著",
+    "沙夜 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784046855619",
+   "title": "ドSな年下御曹司が従順ワンコな仮面を被って迫ってきます 1",
+   "subtitle": "契約妻なのに、これ以上は溺愛致死量です!",
+   "volumeTitle": "",
+   "authors": [
+    "那由他 漫画",
+    "佐倉伊織 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジーンLINEコミックス"
+   ]
+  },
+  {
+   "isbn": "9784046856814",
+   "title": "ピンクにきゅんしていいですか 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "藤埜 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "fleur comics"
+   ]
+  },
+  {
+   "isbn": "9784049722000",
+   "title": "極魔法少女 1",
+   "subtitle": "EXTREME MAGICAL GIRL",
+   "volumeTitle": "",
+   "authors": [
+    "さくまよしはる 漫画",
+    "高橋右手 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGAバルコミックス"
+   ]
+  },
+  {
+   "isbn": "9784049722611",
+   "title": "拾われた没落令嬢は堅物侯爵様に溺愛されたい",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "卯城チカ 著"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Pomme Comics"
+   ]
+  },
+  {
+   "isbn": "9784049722703",
+   "title": "運命の番と結婚したら、天使息子の継母になりました 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "篠崎ゆうま 漫画",
+    "せあら里奈 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フロースコミック"
+   ]
+  },
+  {
+   "isbn": "9784049722789",
+   "title": "勝手に召喚したくせに「行き遅れだから聖女ではない」と言われました 3",
+   "subtitle": "異世界はとても面倒です",
+   "volumeTitle": "",
+   "authors": [
+    "海石ともえ 漫画",
+    "ぷにちゃん 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGAバルコミックス"
+   ]
+  },
+  {
+   "isbn": "9784049722802",
+   "title": "ボートガール! 1",
+   "subtitle": "BOAT GIRL",
+   "volumeTitle": "",
+   "authors": [
+    "青木裕 漫画",
+    "四葉夕ト 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGAバルコミックス"
+   ]
+  },
+  {
+   "isbn": "9784049722826",
+   "title": "聖剣とビキニアーマー 3",
+   "subtitle": "Holy Sword and Bikini Armor",
+   "volumeTitle": "",
+   "authors": [
+    "富士山まる 漫画"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGAバルコミックス"
+   ]
+  },
+  {
+   "isbn": "9784049723007",
+   "title": "国王陛下、私を飼ってください! 2",
+   "subtitle": "妹の身代わりで貢ぎ物にされましたが、愛され犬を目指します",
+   "volumeTitle": "",
+   "authors": [
+    "乙黒ゆう 漫画",
+    "椿蛍 原作"
+   ],
+   "edition": "",
+   "publisher": "KADOKAWA",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Pomme Comics"
+   ]
+  },
+  {
+   "isbn": "9784052063503",
+   "title": "小栗上野介",
+   "subtitle": "「逆賊」と呼ばれた近代日本の真の立役者",
+   "volumeTitle": "",
+   "authors": [
+    "大久保ヤマト まんが",
+    "大石学 監修"
+   ],
+   "edition": "",
+   "publisher": "Gakken",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "学研まんが日本と世界の伝記"
+   ]
+  },
+  {
+   "isbn": "9784053064158",
+   "title": "マンガでなるほど小学生のためのちょ〜わかる英語",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "クリストファー・アイゼンフィールド まんが",
+    "Gakken 編"
+   ],
+   "edition": "",
+   "publisher": "Gakken",
+   "distributor": "",
+   "published": "2026-11",
+   "series": []
+  },
+  {
+   "isbn": "9784065450789",
+   "title": "クラス転移で拠点魔法を手に入れたら、ハーレム共同生活が始まりました 1",
+   "subtitle": "絶海の孤島でサバイバルが始まったけど、俺だけが女子と一緒に楽しく快適に生活できるらしい",
+   "volumeTitle": "",
+   "authors": [
+    "百井一途 漫画",
+    "毒沼 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065451366",
+   "title": "シャドウ・アサシンズ・ワールド 6",
+   "subtitle": "影は薄いけど、最強忍者やってます",
+   "volumeTitle": "",
+   "authors": [
+    "五色安未 漫画",
+    "空山トキ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065451380",
+   "title": "私の魔法は絶対に当たるんです 2",
+   "subtitle": "スローライフを守るために魔法を撃ち続けていたら、いつの間にか森の聖女になっていました",
+   "volumeTitle": "",
+   "authors": [
+    "大庭下門 漫画",
+    "天坂つばさ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065451403",
+   "title": "お嬢様探偵ありすと少年執事ゆきとの事件簿 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "兎咲みいこ 漫画",
+    "藤野恵美 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065451458",
+   "title": "<パクパクですわ>追放されたお嬢様の『モンスターを食べるほど強くなる』スキルは、1食で1レベルアップする前代未聞の最強スキルでした。 8",
+   "subtitle": "3日で人類最強になりましたわ〜!",
+   "volumeTitle": "",
+   "authors": [
+    "島知宏 漫画",
+    "音速炒飯 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065452387",
+   "title": "パンプキン・シザーズ 25",
+   "subtitle": "帝国陸軍情報部第3課",
+   "volumeTitle": "",
+   "authors": [
+    "岩永亮太郎 著"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "講談社コミックスデラックス月刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065452479",
+   "title": "聖女に噓は通じない 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "浅見よう 漫画",
+    "日向夏 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "月刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065453254",
+   "title": "青麦と時鳥 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "和田あつむ 漫画",
+    "久生夕貴 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "講談社コミックスデラックス月刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065453421",
+   "title": "新仮面ライダーSPIRITSロンリー仮面ライダー編 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "村枝賢一 漫画",
+    "石ノ森章太郎 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "月刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065453438",
+   "title": "新仮面ライダーSPIRITSロンリー仮面ライダー編 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "村枝賢一 漫画",
+    "石ノ森章太郎 原作"
+   ],
+   "edition": "特装版",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "プレミアムKC"
+   ]
+  },
+  {
+   "isbn": "9784065453827",
+   "title": "香穂ちゃんは顔がわからない 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "綾野綾乃 漫画",
+    "青空青豆 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モーニング"
+   ]
+  },
+  {
+   "isbn": "9784065454329",
+   "title": "最弱貴族に転生したので悪役たちを集めてみた 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "sorani 漫画",
+    "空野進 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065454367",
+   "title": "よくわからないけれど異世界に転生していたようです 33",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "内々けやき 漫画",
+    "あし 原案"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065454398",
+   "title": "みんな蛍を殺したかった 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "瀬戸さとみ 漫画",
+    "木爾チレン 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065454459",
+   "title": "「ククク…。奴は四天王の中でも最弱」と解雇された俺、なぜか勇者と聖女の師匠になる 13",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "芳橋アツシ 漫画",
+    "延野正行 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065454701",
+   "title": "異世界メイドの三ツ星グルメ 6",
+   "subtitle": "現代ごはん作ったら王宮で大バズリしました",
+   "volumeTitle": "",
+   "authors": [
+    "U4 漫画",
+    "モリタ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウスコミックス"
+   ]
+  },
+  {
+   "isbn": "9784065454770",
+   "title": "こじらせ幼馴染が攻略させてくれない 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "麻井あらた 著"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Honey Milk Comics"
+   ]
+  },
+  {
+   "isbn": "9784065454800",
+   "title": "泣かないシュクレと甘いキス 3",
+   "subtitle": "Sucre that doesn't dissolve and sweet kiss",
+   "volumeTitle": "",
+   "authors": [
+    "南華つくる 著"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Honey Milk Comics"
+   ]
+  },
+  {
+   "isbn": "9784065454954",
+   "title": "パリピ孔明 27",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "小川亮 漫画",
+    "四葉夕ト 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ヤングマガジン"
+   ]
+  },
+  {
+   "isbn": "9784065455012",
+   "title": "技巧貸与のとりかえし 14",
+   "subtitle": "トイチって最初に言ったよな?",
+   "volumeTitle": "",
+   "authors": [
+    "小山ナオト 漫画",
+    "黄波戸井ショウリ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ヤングマガジン"
+   ]
+  },
+  {
+   "isbn": "9784065455333",
+   "title": "夫が死にかけたので、あの世に連れ戻しに行った話 1",
+   "subtitle": "死神ガイドと冥界へ、魂の救出ミッション",
+   "volumeTitle": "",
+   "authors": [
+    "naked ape 漫画",
+    "西きほこ 原案"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065455425",
+   "title": "没落麗子のシンデレラグルメ 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "あおいりか 漫画",
+    "まえだたかひろ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モーニング"
+   ]
+  },
+  {
+   "isbn": "9784065456545",
+   "title": "アカデミー最強のモブヒーラー 2",
+   "subtitle": "死にゲー世界のモブに転生した俺は、外れジョブ<ヒーラー>と原作知識で無双する",
+   "volumeTitle": "",
+   "authors": [
+    "阿倍野ちゃこ 漫画",
+    "八又ナガト 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ヤングマガジン"
+   ]
+  },
+  {
+   "isbn": "9784065456576",
+   "title": "ゴールデンドロップ 16",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "上月亮 作画",
+    "津覇圭一 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ヤングマガジン"
+   ]
+  },
+  {
+   "isbn": "9784065456668",
+   "title": "カインズオブブルー! 2",
+   "subtitle": "Kinds of Blue",
+   "volumeTitle": "",
+   "authors": [
+    "岩矢滉一朗 著"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "講談社コミックスデラックス月刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065456989",
+   "title": "信じていた仲間達にダンジョン奥地で殺されかけたがギフト『無限ガチャ』でレベル9999の仲間達を手に入れて元パーティーメンバーと世界に復讐&『ざまぁ!』します! 24",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "大前貴史 作画",
+    "明鏡シスイ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065457054",
+   "title": "転生したら第七王子だったので、気ままに魔術を極めます 25",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "石沢庸介 作画",
+    "謙虚なサークル 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065457115",
+   "title": "殺し屋の営業術 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "藤 漫画",
+    "野宮有 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065457139",
+   "title": "黄昏町プリズナーズ 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "藤モロホシ 漫画",
+    "ショーキ名古屋 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065457238",
+   "title": "田んぼで拾った女騎士、田舎で俺の嫁だと思われている 9",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "音羽さおり 漫画",
+    "錬金王 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065457276",
+   "title": "追放された転生王子、『自動製作』スキルで領地を爆速で開拓し最強の村を作ってしまう 9",
+   "subtitle": "最強クラフトスキルで始める、楽々領地開拓スローライフ",
+   "volumeTitle": "",
+   "authors": [
+    "ダイチ 漫画",
+    "熊乃げん骨 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065459607",
+   "title": "少女マクベス 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "うまみザウルス 漫画",
+    "降田天 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シリウス"
+   ]
+  },
+  {
+   "isbn": "9784065460108",
+   "title": "悪役令嬢の四畳半オフショットクロニクル 1",
+   "subtitle": "Akuyaku Reijou no Yojouhan off shot chronicle",
+   "volumeTitle": "",
+   "authors": [
+    "岡野く仔 著"
+   ],
+   "edition": "",
+   "publisher": "星海社",
+   "distributor": "講談社",
+   "published": "2026-11",
+   "series": [
+    "星海社COMICS",
+    "ツイ4"
+   ]
+  },
+  {
+   "isbn": "9784065460191",
+   "title": "異世界辺境メシ 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "つな吉 漫画",
+    "神楽ソラ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モーニング"
+   ]
+  },
+  {
+   "isbn": "9784065461075",
+   "title": "排水溝につまったスライムを日々かたづけるだけの底辺職、なぜか実力者たちの熱い視線を集めてしまう 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "夏川入口 漫画",
+    "北川ニキタ 原作"
+   ],
+   "edition": "",
+   "publisher": "講談社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "週刊少年マガジン"
+   ]
+  },
+  {
+   "isbn": "9784065461761",
+   "title": "徒然チルドレン 10",
+   "subtitle": "カラー版",
+   "volumeTitle": "",
+   "authors": [
+    "若林稔弥 著"
+   ],
+   "edition": "",
+   "publisher": "星海社",
+   "distributor": "講談社",
+   "published": "2026-11",
+   "series": [
+    "星海社COMICS",
+    "ツイ4"
+   ]
+  },
+  {
+   "isbn": "9784088851471",
+   "title": "ヘタリアWorld★Stars Gangsta 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "日丸屋秀和 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088851525",
+   "title": "クソ女に幸あれ 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "岸川瑞樹 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088851556",
+   "title": "再婚承認を要求します 10",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "SUMPUL 作画",
+    "HereLee 脚色"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS TOON"
+   ]
+  },
+  {
+   "isbn": "9784088852256",
+   "title": "魔都精兵のスレイブ 22",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "竹村洋平 漫画",
+    "タカヒロ 原作"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088852362",
+   "title": "UNDER DOCTOR 3",
+   "subtitle": "",
+   "volumeTitle": "蛇使い",
+   "authors": [
+    "谷本今日 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス"
+   ]
+  },
+  {
+   "isbn": "9784088852379",
+   "title": "しのびごと 10",
+   "subtitle": "",
+   "volumeTitle": "八家蒐集",
+   "authors": [
+    "みたらし三大 漫画",
+    "たけぐし一本 原作"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス"
+   ]
+  },
+  {
+   "isbn": "9784088852409",
+   "title": "鵺の陰陽師 17",
+   "subtitle": "",
+   "volumeTitle": "自らの力で",
+   "authors": [
+    "川江康太 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス"
+   ]
+  },
+  {
+   "isbn": "9784088852423",
+   "title": "悪霊家族 2",
+   "subtitle": "",
+   "volumeTitle": "悪霊マラソン",
+   "authors": [
+    "にしこ"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "最強ジャンプ"
+   ]
+  },
+  {
+   "isbn": "9784088852454",
+   "title": "エクソシストを堕とせない 16",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "フカヤマますく ART",
+    "有馬あるま STORY"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088852478",
+   "title": "僕の彼女は決戦兵器 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "田代哲也 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS SQ."
+   ]
+  },
+  {
+   "isbn": "9784088852508",
+   "title": "ニシトーキョーメタルブラザーズ 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "瀬澤ノブコ 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088852515",
+   "title": "世界を繫ぎ尽くすインターネット巫女 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "木野イチカ 作画",
+    "コガッツオ 原作"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088852713",
+   "title": "ゴーストキャッチャーズ! 1",
+   "subtitle": "",
+   "volumeTitle": "ゴーストキャッチャーズ誕生!",
+   "authors": [
+    "いけだ響"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "最強ジャンプ"
+   ]
+  },
+  {
+   "isbn": "9784088852843",
+   "title": "夏と蛍籠 2",
+   "subtitle": "",
+   "volumeTitle": "愚かな虫共",
+   "authors": [
+    "里庄マサヨシ"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス"
+   ]
+  },
+  {
+   "isbn": "9784088852867",
+   "title": "ハイキュー!!キャラクターリミックス絆 及川と岩泉",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "古舘春一"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMPキャラクターREMIX"
+   ]
+  },
+  {
+   "isbn": "9784088852911",
+   "title": "茜部先生は照れ知らず 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "多治見尚哉"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS SQ."
+   ]
+  },
+  {
+   "isbn": "9784088852935",
+   "title": "生活マン 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "あやき 漫画",
+    "南田冬 原作"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088852942",
+   "title": "生活マン 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "あやき 漫画",
+    "南田冬 原作"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088852959",
+   "title": "カノンマスター 1",
+   "subtitle": "",
+   "volumeTitle": "辺境の師弟",
+   "authors": [
+    "町田麗弥 著"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス"
+   ]
+  },
+  {
+   "isbn": "9784088852966",
+   "title": "THE MARSHAL KING 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "Boichi"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784088853376",
+   "title": "ノイズリング 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "翼 作画",
+    "安芸勘谷 原作"
+   ],
+   "edition": "",
+   "publisher": "集英社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ジャンプコミックス",
+    "JUMP COMICS+"
+   ]
+  },
+  {
+   "isbn": "9784091671233",
+   "title": "詩歌川百景 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "吉田秋生 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "flowers comics"
+   ]
+  },
+  {
+   "isbn": "9784098548644",
+   "title": "おうまのありま先生 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "田口ケンジ 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "サンデーうぇぶり少年サンデーコミックス",
+    "SHONEN SUNDAY COMICS SPECIAL"
+   ]
+  },
+  {
+   "isbn": "9784098548866",
+   "title": "おじ転生 6",
+   "subtitle": "悪役令嬢の加齢なる生活",
+   "volumeTitle": "",
+   "authors": [
+    "相葉キョウコ 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "サンデーうぇぶり少年サンデーコミックス",
+    "SHONEN SUNDAY COMICS SPECIAL"
+   ]
+  },
+  {
+   "isbn": "9784098548880",
+   "title": "獣王と薬草 10",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "坂野旭 作画",
+    "艮田竜和 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "裏少年サンデーコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098548897",
+   "title": "ペルソナ5 17",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "村崎久都 漫画",
+    "アトラス 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "裏少年サンデーコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098548903",
+   "title": "史上最強オークさんの楽しい異世界ハーレムづくり 16",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "月見隆士 漫画",
+    "月夜涙 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "裏少年サンデーコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098548941",
+   "title": "GREEN BOY 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "田代弓也"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "マンガワンコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098548958",
+   "title": "及第点でも青春を! 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "月瀬しろ"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "マンガワンコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098548965",
+   "title": "闇堕ち勇者の背信配信 5",
+   "subtitle": "追放され、隠しボス部屋に放り込まれた結果、ボスと探索者狩り配信を始める〜@comic",
+   "volumeTitle": "",
+   "authors": [
+    "幸路 漫画",
+    "広路なゆる 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "マンガワンコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098550029",
+   "title": "平成ヲタクリメンバーズ 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "伊緒直道 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ゲッサン少年サンデーコミックススペシャル",
+    "SHONEN SUNDAY COMICS SPECIAL"
+   ]
+  },
+  {
+   "isbn": "9784098550036",
+   "title": "アサギロ 34",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ヒラマツミノル 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ゲッサン少年サンデーコミックス"
+   ]
+  },
+  {
+   "isbn": "9784098641673",
+   "title": "バイバイじゃあねコッペ 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "野火けーたろ 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビッグコミックス",
+    "スピリッツ"
+   ]
+  },
+  {
+   "isbn": "9784098735815",
+   "title": "神無月紫子の優雅な暇潰し 19",
+   "subtitle": "Yukariko Kannazuki's elegant killing of time",
+   "volumeTitle": "",
+   "authors": [
+    "赤石路代 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "flowersフラワーコミックスα"
+   ]
+  },
+  {
+   "isbn": "9784098735822",
+   "title": "緋のつがい 6",
+   "subtitle": "Lovers in Scarlet",
+   "volumeTitle": "",
+   "authors": [
+    "さいとうちほ 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "flowersフラワーコミックスα"
+   ]
+  },
+  {
+   "isbn": "9784098735839",
+   "title": "VSルパン 8",
+   "subtitle": "VS LUPIN",
+   "volumeTitle": "",
+   "authors": [
+    "さいとうちほ 著",
+    "モーリス・ルブラン 原案"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "flowersフラワーコミックスα"
+   ]
+  },
+  {
+   "isbn": "9784098736041",
+   "title": "100億婚 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "市原ゆうき 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "プチコミックフラワーコミックスα"
+   ]
+  },
+  {
+   "isbn": "9784098736058",
+   "title": "堕悪魔ルシェルの禁断の誘惑 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "長江朋美 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "プチコミックフラワーコミックスα"
+   ]
+  },
+  {
+   "isbn": "9784098736065",
+   "title": "レス 7",
+   "subtitle": "ヘタくそなのはお互いさまです。",
+   "volumeTitle": "",
+   "authors": [
+    "深海魚 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "プチコミックフラワーコミックスα"
+   ]
+  },
+  {
+   "isbn": "9784098736188",
+   "title": "ミーガンとD卿 1",
+   "subtitle": "ダフォディルの宣言",
+   "volumeTitle": "",
+   "authors": [
+    "木原敏江 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "FLOWER COMICS SPECIAL"
+   ]
+  },
+  {
+   "isbn": "9784098736362",
+   "title": "極悪女帝の後宮 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "天城望 漫画",
+    "宮野美嘉 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フラワーコミックスα",
+    "yawaspi"
+   ]
+  },
+  {
+   "isbn": "9784098736379",
+   "title": "後宮茶妃伝 10",
+   "subtitle": "寵妃は愛より茶が欲しい",
+   "volumeTitle": "",
+   "authors": [
+    "井山くらげ 漫画",
+    "唐澤和希 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フラワーコミックスα",
+    "yawaspi"
+   ]
+  },
+  {
+   "isbn": "9784098736386",
+   "title": "みにくい小鳥の婚約 Volume01",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "茶九楽ゆっけ 漫画",
+    "水守糸子 原作"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "フラワーコミックスα",
+    "yawaspi"
+   ]
+  },
+  {
+   "isbn": "9784098736836",
+   "title": "弱火の魔法 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "衿沢世衣子 著"
+   ],
+   "edition": "",
+   "publisher": "小学館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "FLOWER COMICS SPECIAL"
+   ]
+  },
+  {
+   "isbn": "9784107729941",
+   "title": "ルシファーさんの堕落ごはん 1",
+   "subtitle": "モンスターストライク",
+   "volumeTitle": "",
+   "authors": [
+    "麦野イヌ 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107729958",
+   "title": "サン王子は妻になりたい 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "青辺マヒト"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107729965",
+   "title": "マイペースと歩く 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "三本阪奈 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107729972",
+   "title": "三咲くんは攻略キャラじゃない 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ナツイチ 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107729989",
+   "title": "俺のワクチンだけがゾンビ化した世界を救える 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ゴ太郎 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107729996",
+   "title": "傾国の仕立て屋ローズ・ベルタン 12",
+   "subtitle": "la couturière dangereuse Rose Bertin",
+   "volumeTitle": "",
+   "authors": [
+    "磯見仁月 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107730008",
+   "title": "沖縄で好きになった子が方言すぎてツラすぎる 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "空えぐみ 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107730015",
+   "title": "働かないふたり 39",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "吉田覚 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784107730022",
+   "title": "133cmの景色 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ひるのつき子 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS",
+    "CORAL"
+   ]
+  },
+  {
+   "isbn": "9784107730039",
+   "title": "ならずもの恋慕 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "やまだはるか 著"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS",
+    "CORAL"
+   ]
+  },
+  {
+   "isbn": "9784107730046",
+   "title": "おひとりさまホテル 10",
+   "subtitle": "Don't disturb",
+   "volumeTitle": "",
+   "authors": [
+    "マキヒロチ 漫画",
+    "まろ 原案"
+   ],
+   "edition": "",
+   "publisher": "新潮社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCH COMICS",
+    "CORAL"
+   ]
+  },
+  {
+   "isbn": "9784160902602",
+   "title": "八秒で跳べ 1",
+   "subtitle": "Jump in 8 Seconds",
+   "volumeTitle": "",
+   "authors": [
+    "夏嶋みき 漫画",
+    "坪田侑也 原作"
+   ],
+   "edition": "",
+   "publisher": "文藝春秋",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Seasons"
+   ]
+  },
+  {
+   "isbn": "9784160902640",
+   "title": "満月珈琲店の星詠み 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "まさきりょう 漫画",
+    "望月麻衣 原作"
+   ],
+   "edition": "",
+   "publisher": "文藝春秋",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Seasons"
+   ]
+  },
+  {
+   "isbn": "9784160902657",
+   "title": "死体は語る 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "小針かわず 漫画",
+    "上野正彦 原案"
+   ],
+   "edition": "",
+   "publisher": "文藝春秋",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BUNCOMI"
+   ]
+  },
+  {
+   "isbn": "9784160902664",
+   "title": "竜馬がゆく 18",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "鈴ノ木ユウ 漫画",
+    "司馬遼太郎 原作"
+   ],
+   "edition": "",
+   "publisher": "文藝春秋",
+   "distributor": "",
+   "published": "2026-11",
+   "series": []
+  },
+  {
+   "isbn": "9784160902688",
+   "title": "最恐魔法使いの愛が一途すぎる 2",
+   "subtitle": "封印された元聖女は禁忌の愛でお目覚めです",
+   "volumeTitle": "",
+   "authors": [
+    "白良木羅々 漫画",
+    "来須みかん 原作"
+   ],
+   "edition": "",
+   "publisher": "文藝春秋",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Seasons Fantasy"
+   ]
+  },
+  {
+   "isbn": "9784253019231",
+   "title": "僕の心のヤバイやつ 14",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "桜井のりお"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "SHŌNEN CHAMPION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784253019293",
+   "title": "シグルイ 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "山口貴由 漫画",
+    "南條範夫 原作"
+   ],
+   "edition": "愛蔵版",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": []
+  },
+  {
+   "isbn": "9784253019309",
+   "title": "シグルイ 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "山口貴由 漫画",
+    "南條範夫 原作"
+   ],
+   "edition": "愛蔵版",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": []
+  },
+  {
+   "isbn": "9784253020152",
+   "title": "バキ外伝ガイアとシコルスキー 12",
+   "subtitle": "ときどきノムラ 二人だけど三人暮らし",
+   "volumeTitle": "",
+   "authors": [
+    "林たかあき 漫画",
+    "板垣恵介 原案"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020558",
+   "title": "僕の心のヤバイやつ ラブコメディが始まらない 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "七坂ハイカ 漫画",
+    "桜井のりお 原作"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "SHŌNEN CHAMPION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784253020565",
+   "title": "半蔵と十三人の女忍たち 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "中村勇志"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020572",
+   "title": "ぴゅあぴゅあデビルあくみょんさん 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "櫻井あつひと"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020589",
+   "title": "拝田さんはヘタレ顔が見たい 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "うらのりつ 著"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020602",
+   "title": "かいじゅうたん、現る。 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "中村たつおき 著"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020619",
+   "title": "U.M.A 6",
+   "subtitle": "未確認総合格闘技",
+   "volumeTitle": "",
+   "authors": [
+    "ミルクマン"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020626",
+   "title": "ブラザー仁義 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "小沢としお 著"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020633",
+   "title": "織田家の長男に生まれました 13",
+   "subtitle": "戦国時代に転生したけど、死にたくないので改革を起こします",
+   "volumeTitle": "",
+   "authors": [
+    "逸見兎歌 漫画",
+    "大沼田伊勢彦 原作"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020640",
+   "title": "学園アイドルマスターGOLD RUSH 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "沖乃ゆう 作画",
+    "猪ノ谷言葉 脚本・構成"
+   ],
+   "edition": "特装版",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "SHŌNEN CHAMPION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784253020657",
+   "title": "学園アイドルマスターGOLD RUSH 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "沖乃ゆう 作画",
+    "猪ノ谷言葉 脚本・構成"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020664",
+   "title": "チェリー勇者と“せい”なる剣 10",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "内場悠月 著"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020671",
+   "title": "漫画ゆうえんち 11",
+   "subtitle": "バキ外伝",
+   "volumeTitle": "",
+   "authors": [
+    "藤田勇利亜 漫画",
+    "板垣恵介 原案"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020688",
+   "title": "まりも兄弟の茶飯事 11",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "イトノコ 漫画",
+    "蔵人幸明 原作"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020695",
+   "title": "追放僧侶の賢者タイム 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "鈴木シオン 作画",
+    "野原のはて 原作"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "少年チャンピオン・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784253020794",
+   "title": "家活!",
+   "subtitle": "女ふたり、家を買う?",
+   "volumeTitle": "",
+   "authors": [
+    "エイタツ 作画",
+    "四ツ原フリコ 原作"
+   ],
+   "edition": "",
+   "publisher": "秋田書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "A.L.C.DX"
+   ]
+  },
+  {
+   "isbn": "9784301007371",
+   "title": "家で無能と言われ続けた俺ですが、世界的には超有能だったようです 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "鈴木匡 漫画",
+    "kimimaro 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301007630",
+   "title": "限界社会人さんを救えるのはクソデカ感情ストーカーちゃんだけでした 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ちさこ"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008071",
+   "title": "ファイナルファンタジー ロスト・ストレンジャー 15",
+   "subtitle": "FINAL FANTASY LOST STRANGER",
+   "volumeTitle": "",
+   "authors": [
+    "亀屋樹 漫画",
+    "水瀬葉月 原案"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスSUPER"
+   ]
+  },
+  {
+   "isbn": "9784301008507",
+   "title": "3度目の皇女は孤児院で花開く 1",
+   "subtitle": "やり直し皇女ですが、正体を隠していたのになぜか殿下に気に入られました",
+   "volumeTitle": "",
+   "authors": [
+    "壱星でしか 漫画",
+    "緋色の雨 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008514",
+   "title": "そうだ、売国しよう 20",
+   "subtitle": "天才王子の赤字国家再生術",
+   "volumeTitle": "",
+   "authors": [
+    "えむだ 漫画",
+    "鳥羽徹 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008521",
+   "title": "俺は冒険者ギルドの悪徳ギルドマスター 4",
+   "subtitle": "人材を適材適所に追放したら、なぜかめちゃくちゃ感謝されました",
+   "volumeTitle": "",
+   "authors": [
+    "やつきしろ 作画",
+    "茨木野 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008538",
+   "title": "悪役貴族が開き直って破滅フラグを“実力”で叩き折っていたら、いつの間にかヒロイン達から英雄視されるようになった件 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "てにたつじ 漫画",
+    "楓原こうた 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008552",
+   "title": "ギルドを追放されたけどもふもふ神獣に授かった神スキル<ランダム錬金>で最強のギルドを作って無双します 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "てんたし 作画",
+    "すかいふぁーむ 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008569",
+   "title": "外れスキル<毒無効>を得て追放された転生者、たまたま死んでいたSSSランクの魔物の肉<猛毒>を食べたらチートスキルを手に入れてしまった 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "松島菜摘 漫画",
+    "夜分長文 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008576",
+   "title": "見捨てられた最弱テイマー、封印されていた美少女ドラゴンと契約して最強に至る 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "冨田洋一郎 漫画",
+    "岸本和葉 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008583",
+   "title": "身代わりで嫁いだ冷酷国王は初恋相手でした 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "輝 漫画",
+    "あおい 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008590",
+   "title": "私は生贄のはずですが 3",
+   "subtitle": "不遇少女は優しい吸血鬼に溺愛され幸せになる",
+   "volumeTitle": "",
+   "authors": [
+    "灰音アサナ 漫画",
+    "八緒あいら 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008606",
+   "title": "呪いのせいで勇者パーティーを追放されたおっさん戦士、領主になってマイペースに辺境開拓を進めていたはずが強すぎて爆速で領地が発展していきます 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "茶心彩 作画",
+    "すかいふぁーむ 原案"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008613",
+   "title": "天涯孤独の元公爵令嬢、幼女を拾う 1",
+   "subtitle": "最強に可愛い娘と幸せになります!",
+   "volumeTitle": "",
+   "authors": [
+    "都瑚央 漫画",
+    "美原風香 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008620",
+   "title": "魔物を従える“帝印”を持つ転生賢者 9",
+   "subtitle": "かつての魔法と従魔でひっそり最強の冒険者になる",
+   "volumeTitle": "",
+   "authors": [
+    "DieepZee 作画",
+    "苗原一 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008637",
+   "title": "聖女が「甘やかしてくれる優しい旦那様」を募集したら国王陛下が立候補してきた 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "橋井こま 漫画",
+    "瀬尾優梨 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008644",
+   "title": "冷血貴族の婚約拒絶録 1",
+   "subtitle": "オレは絶対に、結婚などしない",
+   "volumeTitle": "",
+   "authors": [
+    "冬樹える 漫画",
+    "小鈴危一 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008651",
+   "title": "異世界帰りの勇者が現代最強! 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "さめだ小判 漫画",
+    "白石新 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008668",
+   "title": "灰宮先輩は怖くてかわいい 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "神山すむ"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784301008675",
+   "title": "灰宮先輩は怖くてかわいい 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "神山すむ"
+   ],
+   "edition": "特装版",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "SEコミックスプレミアム"
+   ]
+  },
+  {
+   "isbn": "9784301008729",
+   "title": "裏世界ピクニック 17",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "水野英多 作画",
+    "宮澤伊織 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックス"
+   ]
+  },
+  {
+   "isbn": "9784301008736",
+   "title": "黄泉のツガイ 14",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "荒川弘 著"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックス"
+   ]
+  },
+  {
+   "isbn": "9784301008743",
+   "title": "僕の呪いの吸血姫 10",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "金井千咲貴 著"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックス"
+   ]
+  },
+  {
+   "isbn": "9784301008750",
+   "title": "転生したら序盤で死ぬ中ボスだった 13",
+   "subtitle": "ヒロイン眷属化で生き残る",
+   "volumeTitle": "",
+   "authors": [
+    "正璽(Friendly Land) 漫画",
+    "稲下竹刀 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008767",
+   "title": "龍の贄嫁 3",
+   "subtitle": "虐げられた少女は運命の番として愛される",
+   "volumeTitle": "",
+   "authors": [
+    "すずりモドキ 作画",
+    "碧水雪乃 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008774",
+   "title": "殿下の溺愛はわかりにくい! 3",
+   "subtitle": "婚約したら「君は何もしなくていい」と言われました",
+   "volumeTitle": "",
+   "authors": [
+    "ちらしま 漫画",
+    "柊一葉 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008781",
+   "title": "TS転生美少女音虎玲子は寝取られたい 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "雪ケ嵜仙 漫画",
+    "二本目海老天マン 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008798",
+   "title": "貧乏令嬢は呪いの伯爵と結婚したい 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "カマヤキぱんち 作画",
+    "海野はな 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008811",
+   "title": "私がモテないのはどう考えてもお前らが悪い! 29",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "谷川ニコ 著"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008828",
+   "title": "経験済みなキミと、経験ゼロなオレが、お付き合いする話。 11",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "カルパッチョ野山 漫画",
+    "長岡マキ子 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008835",
+   "title": "ギャルに優しいオタク君 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "草中 作画",
+    "138ネコ 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008842",
+   "title": "ブルーアーカイブゲーム開発部だいぼうけん! 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "水あさと 漫画",
+    "ブルーアーカイブ 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008859",
+   "title": "異世界刀匠の魔剣製作ぐらし 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "慕潔 作画",
+    "荻原数馬 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008866",
+   "title": "恋愛の授業 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "高橋つばさ 著"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008873",
+   "title": "デート・オア・キル 3",
+   "subtitle": "秘密のマッチング",
+   "volumeTitle": "",
+   "authors": [
+    "羊谷あく 著"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008880",
+   "title": "転生伯爵リリーナの結婚 1",
+   "subtitle": "イケメン公爵様の虫除け係!?",
+   "volumeTitle": "",
+   "authors": [
+    "那波マオ 漫画",
+    "翠川稜 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008897",
+   "title": "氷皇子は砂漠の姫に狙われる 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ハリ"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスONLINE"
+   ]
+  },
+  {
+   "isbn": "9784301008903",
+   "title": "転生賢者の異世界ライフ 34",
+   "subtitle": "第二の職業を得て、世界最強になりました",
+   "volumeTitle": "",
+   "authors": [
+    "彭傑 漫画",
+    "進行諸島 原作"
+   ],
+   "edition": "",
+   "publisher": "スクウェア・エニックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ガンガンコミックスUP!"
+   ]
+  },
+  {
+   "isbn": "9784302129799",
+   "title": "冷たさと情熱と",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "夏よしみ 著"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ハーレクインコミックス★キララ"
+   ]
+  },
+  {
+   "isbn": "9784302129805",
+   "title": "幸せを演じて",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "葉月暘子 著"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ハーレクインコミックス★キララ"
+   ]
+  },
+  {
+   "isbn": "9784302129812",
+   "title": "メイドが夢見た9カ月",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "斗田めぐみ 著"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ハーレクインコミックス★キララ"
+   ]
+  },
+  {
+   "isbn": "9784302129829",
+   "title": "十日かぎりの初恋",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "長崎真央子 著"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ハーレクインコミックス★キララ"
+   ]
+  },
+  {
+   "isbn": "9784302130108",
+   "title": "身ごもったら、この結婚は終わりにしましょう 3",
+   "subtitle": "身代わり花嫁はS系弁護士の溺愛に毎夜甘く啼かされる",
+   "volumeTitle": "",
+   "authors": [
+    "黒田うらら 著",
+    "一ノ瀬千景 原作"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "マーマレードコミックス"
+   ]
+  },
+  {
+   "isbn": "9784302130122",
+   "title": "年の差旦那様と極秘授かり婚 1",
+   "subtitle": "イケオジ社長は幼妻と愛娘を過保護に溺愛中",
+   "volumeTitle": "",
+   "authors": [
+    "浦川まさる 著",
+    "斉河燈 原作"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "マーマレードコミックス"
+   ]
+  },
+  {
+   "isbn": "9784302130146",
+   "title": "年の差旦那様と極秘授かり婚 2",
+   "subtitle": "イケオジ社長は幼妻と愛娘を過保護に溺愛中",
+   "volumeTitle": "",
+   "authors": [
+    "浦川まさる 著",
+    "斉河燈 原作"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "マーマレードコミックス"
+   ]
+  },
+  {
+   "isbn": "9784302130726",
+   "title": "王子の求婚は淫らで蜜甘",
+   "subtitle": "身代わりですが婚約者になりました",
+   "volumeTitle": "",
+   "authors": [
+    "霧夢ラテ 著",
+    "巴里野パリス 脚色"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "乙女ドルチェ・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784302130740",
+   "title": "虐げられ令嬢ですが、氷の侯爵が豹変したら溺愛が熱すぎて蕩けそうです",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "果桃なばこ 著"
+   ],
+   "edition": "",
+   "publisher": "ハーパーコリンズ・ジャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "乙女ドルチェ・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784403680854",
+   "title": "マーメイド♡プリンス 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "おげれつたなか"
+   ],
+   "edition": "",
+   "publisher": "新書館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ディアプラスコミックス"
+   ]
+  },
+  {
+   "isbn": "9784403680861",
+   "title": "地図にない恋をした",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "みちのくアタミ 著"
+   ],
+   "edition": "",
+   "publisher": "新書館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ディアプラスコミックス"
+   ]
+  },
+  {
+   "isbn": "9784403680878",
+   "title": "猫田くんと秘密のシェアハウス",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "春田 著"
+   ],
+   "edition": "",
+   "publisher": "新書館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ディアプラスコミックス"
+   ]
+  },
+  {
+   "isbn": "9784403680885",
+   "title": "テンダー・トレース",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "せつこうじ 著"
+   ],
+   "edition": "",
+   "publisher": "新書館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ディアプラスコミックス"
+   ]
+  },
+  {
+   "isbn": "9784403680892",
+   "title": "刻の狭間の君と",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "藤平しらべ"
+   ],
+   "edition": "",
+   "publisher": "新書館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ディアプラスコミックス"
+   ]
+  },
+  {
+   "isbn": "9784408642185",
+   "title": "プレアデスに向かって飛べ",
+   "subtitle": "空を愛した男たちの系譜",
+   "volumeTitle": "",
+   "authors": [
+    "遠藤わたる 著"
+   ],
+   "edition": "",
+   "publisher": "実業之日本社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "RuelleCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784434364808",
+   "title": "死亡フラグを回避すると、毎回エッチする羽目になるのはどうしてでしょうか? 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "フミマロ 漫画",
+    "当麻咲来 原作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "Eternity COMICS"
+   ]
+  },
+  {
+   "isbn": "9784434375385",
+   "title": "そのもふカフェ店主、元・最凶海賊。 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "平一加 作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "アルファポリスCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784434383670",
+   "title": "パパだって、したいSweet Home 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "世尾せりな 著"
+   ],
+   "edition": "",
+   "publisher": "彗星社",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "Glanz BLcomics"
+   ]
+  },
+  {
+   "isbn": "9784434388057",
+   "title": "もふもふと異世界でスローライフを目指します! 17",
+   "subtitle": "ARERENTIER;OR,LIFE IN THE WOODS WITH FAMILIAR SPIRITS",
+   "volumeTitle": "",
+   "authors": [
+    "寺田イサザ 漫画",
+    "カナデ 原作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "アルファポリスCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784434388064",
+   "title": "種族<半神>な俺は異世界でも普通に暮らしたい 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "森山ゆっこ 漫画",
+    "穂高稲穂 原作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "アルファポリスCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784434388071",
+   "title": "狙って追放された創聖魔法使いは異世界を謳歌する 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "鶴山ミト 漫画",
+    "マーラッシュ 原作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "アルファポリスCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784434388088",
+   "title": "不死王はスローライフを希望します 7",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "小滝カイ 漫画",
+    "小狐丸 原作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "アルファポリスCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784434388095",
+   "title": "放逐された転生貴族は、自由にやらせてもらいます 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "細波誠 漫画",
+    "長尾隆生 原作"
+   ],
+   "edition": "",
+   "publisher": "アルファポリス",
+   "distributor": "星雲社",
+   "published": "2026-11",
+   "series": [
+    "アルファポリスCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784522500118",
+   "title": "マンガと図解でよくわかる!はじめての新NISAとiDeCo",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "川部紀子 監修",
+    "よしたに マンガ"
+   ],
+   "edition": "",
+   "publisher": "永岡書店",
+   "distributor": "",
+   "published": "2026-11",
+   "series": []
+  },
+  {
+   "isbn": "9784537174441",
+   "title": "江戸前の旬 135",
+   "subtitle": "銀座柳寿司三代目",
+   "volumeTitle": "",
+   "authors": [
+    "さとう輝 著",
+    "九十九森 原案"
+   ],
+   "edition": "",
+   "publisher": "日本文芸社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "NICHIBUN COMICS"
+   ]
+  },
+  {
+   "isbn": "9784537174458",
+   "title": "漫画家、猟師になる 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "前田治郎"
+   ],
+   "edition": "",
+   "publisher": "日本文芸社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "NICHIBUN COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575425437",
+   "title": "ダンジョンで戦い続けて20年の童貞勇者、地上に戻ったら男女比1:1000の世界だった 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "アナジロ 漫画",
+    "三島千廣 原作"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モンスターコミックス"
+   ]
+  },
+  {
+   "isbn": "9784575425444",
+   "title": "英雄ブランの人生計画 4",
+   "subtitle": "第二の人生は雑用係でお願いします",
+   "volumeTitle": "",
+   "authors": [
+    "青佐のり 漫画",
+    "美紅 原作"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モンスターコミックス"
+   ]
+  },
+  {
+   "isbn": "9784575425451",
+   "title": "ダンジョン配信を切り忘れた有名配信者を助けたら、伝説の探索者としてバズりはじめた 5",
+   "subtitle": "陰キャの俺、謎スキルだと思っていた《ルール無視》でうっかり無双",
+   "volumeTitle": "",
+   "authors": [
+    "鳴九 漫画",
+    "どまどま 原作"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モンスターコミックス"
+   ]
+  },
+  {
+   "isbn": "9784575425468",
+   "title": "ポイントギフター《経験値分配能力者》の異世界最強ソロライフ 8",
+   "subtitle": "ブラックギルドから解放された男は万能最強職として無双する",
+   "volumeTitle": "",
+   "authors": [
+    "日野彰 漫画",
+    "九十九弐式 原作"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モンスターコミックス"
+   ]
+  },
+  {
+   "isbn": "9784575425475",
+   "title": "魔王様、リトライ!R 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "身ノ丈あまる 漫画",
+    "神埼黒音 原作"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "モンスターコミックス"
+   ]
+  },
+  {
+   "isbn": "9784575862881",
+   "title": "いつかはオールライト 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ゴトウユキコ 著"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862898",
+   "title": "人魚姫の靴屋さん 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "たなかのか"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862904",
+   "title": "ちょっと!いいもの食べよう終末レシピ 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "伊勢ともか"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862911",
+   "title": "優しい人の×し方 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "しだらちより"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862928",
+   "title": "眼下は昏い京王線です 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "tom等 漫画",
+    "芦花公園 原作"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862935",
+   "title": "石神戦記 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "古日向いろは 著"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862942",
+   "title": "復讐の未亡人 13",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "黒澤R 著"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS",
+    "毒りんごcomic"
+   ]
+  },
+  {
+   "isbn": "9784575862959",
+   "title": "小金井兄妹の休息 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "菅原亮きん 著"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784575862966",
+   "title": "シン幸せの時間 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "国友やすゆき 原案",
+    "チーム幸せの時間 漫画"
+   ],
+   "edition": "",
+   "publisher": "双葉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ACTION COMICS"
+   ]
+  },
+  {
+   "isbn": "9784577054468",
+   "title": "こうえんでアンパンマンをさがせ!",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "やなせたかし 原作",
+    "トムス・エンタテインメント 作画"
+   ],
+   "edition": "",
+   "publisher": "フレーベル館",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "アンパンマンをさがせ!プレイス"
+   ]
+  },
+  {
+   "isbn": "9784592222682",
+   "title": "婚約者は溺愛のふり 8",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "仲野えみこ 著"
+   ],
+   "edition": "",
+   "publisher": "白泉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "花とゆめCOMICS",
+    "LaLa"
+   ]
+  },
+  {
+   "isbn": "9784592231745",
+   "title": "ウチの万李がお世話になります 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "海道ちとせ 著"
+   ],
+   "edition": "",
+   "publisher": "白泉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "花とゆめCOMICS",
+    "LaLa"
+   ]
+  },
+  {
+   "isbn": "9784592231752",
+   "title": "天音お嬢様の言うことには 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "辻田りり子 著"
+   ],
+   "edition": "",
+   "publisher": "白泉社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "花とゆめCOMICS",
+    "LaLa"
+   ]
+  },
+  {
+   "isbn": "9784785983178",
+   "title": "近野智夏の腐じょうな日常 10",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "大羽隆廣 作画",
+    "渡邊ダイスケ 原作"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "YKコミックス"
+   ]
+  },
+  {
+   "isbn": "9784785983185",
+   "title": "悪役令嬢転生おじさん 11",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "上山道郎 著"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "YKコミックス"
+   ]
+  },
+  {
+   "isbn": "9784785983192",
+   "title": "女神の加護を受けしママのサーガ 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "塩野干支郎次"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "YKコミックス"
+   ]
+  },
+  {
+   "isbn": "9784785983208",
+   "title": "呪われ皇子と茶博士の娘 2",
+   "subtitle": "幻国後宮伝",
+   "volumeTitle": "",
+   "authors": [
+    "桑佳あさ 作画",
+    "鳩見すた 原作"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "YKコミックス",
+    "YKLAMBDA"
+   ]
+  },
+  {
+   "isbn": "9784785983215",
+   "title": "追放聖女の勝ち上がりライフ 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "イヌ乃さゑ汰 作画",
+    "まゆらん 原作"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "YKコミックス",
+    "YKLAMBDA"
+   ]
+  },
+  {
+   "isbn": "9784785983239",
+   "title": "あけくれのれん 4",
+   "subtitle": "今日も誰かのための食堂物語",
+   "volumeTitle": "",
+   "authors": [
+    "ただりえこ 著"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "思い出食堂コミックス"
+   ]
+  },
+  {
+   "isbn": "9784785983246",
+   "title": "午前0時のキッチンカー 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "桑佳あさ 漫画",
+    "藤川よつ葉 原作"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "思い出食堂コミックス"
+   ]
+  },
+  {
+   "isbn": "9784785983253",
+   "title": "白米礼賛 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "にしだかな 著"
+   ],
+   "edition": "",
+   "publisher": "少年画報社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "思い出食堂コミックス"
+   ]
+  },
+  {
+   "isbn": "9784796418515",
+   "title": "シークレットアフターtwilight",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "園瀬もち 著"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784796418584",
+   "title": "恋に落ちたら教えてください",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "黒岩チハヤ 著"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784796418591",
+   "title": "雨とクローバー",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "えだちほほ 著"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784796418607",
+   "title": "ただひとりの人",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ぞう工場 著"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784796418614",
+   "title": "永田町グレートセクレタリー",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "やん 著"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784796418621",
+   "title": "外商の仕事に恋は含まれますか",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "藍衣くらげ 漫画",
+    "夏色ひより 原作"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784796418638",
+   "title": "朴訥クールとゆるふわヤンキー",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "滝春 著"
+   ],
+   "edition": "",
+   "publisher": "海王社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "KAIOHSHA COMICS",
+    "GUSH COMICS"
+   ]
+  },
+  {
+   "isbn": "9784798643243",
+   "title": "魔王の俺が奴隷エルフを嫁にしたんだが、どう愛でればいい? 16",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "板垣ハコ 漫画",
+    "手島史詞 原作"
+   ],
+   "edition": "",
+   "publisher": "ホビージャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "HJコミックス"
+   ]
+  },
+  {
+   "isbn": "9784798643342",
+   "title": "異世界のんびり開拓記 5",
+   "subtitle": "平凡サラリーマン、万能自在のビルド&クラフトスキルで、気ままなスローライフ開拓始めます!",
+   "volumeTitle": "",
+   "authors": [
+    "しょうじひでまさ 漫画",
+    "タライ和治 原作"
+   ],
+   "edition": "",
+   "publisher": "ホビージャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "HJコミックス"
+   ]
+  },
+  {
+   "isbn": "9784798643359",
+   "title": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。 14",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "荻野ケン 漫画",
+    "岸馬きらく 原作"
+   ],
+   "edition": "",
+   "publisher": "ホビージャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "HJコミックス"
+   ]
+  },
+  {
+   "isbn": "9784798643366",
+   "title": "1年限りの契約婚<公爵様の溺愛付き!> 1",
+   "subtitle": "英雄の継母になった私は、どうやら聖女の末裔のようです",
+   "volumeTitle": "",
+   "authors": [
+    "表野まつり 漫画",
+    "和泉 原作"
+   ],
+   "edition": "",
+   "publisher": "ホビージャパン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "HJコミックス"
+   ]
+  },
+  {
+   "isbn": "9784799222263",
+   "title": "10年前にタイムリープして幼馴染のお嬢様を助けたら許嫁になりました 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "煎餅 漫画",
+    "じゅうぜん 原作"
+   ],
+   "edition": "",
+   "publisher": "キルタイムコミュニケーション",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "シャイニーコミックス 10"
+   ]
+  },
+  {
+   "isbn": "9784799222393",
+   "title": "第七勇者は魔王さま! 1",
+   "subtitle": "猫かぶり聖女はラスボスと共に旅をする",
+   "volumeTitle": "",
+   "authors": [
+    "白黒 漫画"
+   ],
+   "edition": "",
+   "publisher": "キルタイムコミュニケーション",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ブリーゼコミックス"
+   ]
+  },
+  {
+   "isbn": "9784799779446",
+   "title": "遙来くん家の戀事変 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "三日ミタ 著"
+   ],
+   "edition": "",
+   "publisher": "リブレ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビーボーイオメガバースコミックス"
+   ]
+  },
+  {
+   "isbn": "9784799780107",
+   "title": "ぞんBITCH!!! 上",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "nぽぽ 著"
+   ],
+   "edition": "",
+   "publisher": "リブレ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビーボーイコミックスデラックス"
+   ]
+  },
+  {
+   "isbn": "9784799780114",
+   "title": "ぞんBITCH!!! 下",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "nぽぽ 著"
+   ],
+   "edition": "",
+   "publisher": "リブレ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビーボーイコミックスデラックス"
+   ]
+  },
+  {
+   "isbn": "9784799780121",
+   "title": "先輩、ナカみせて 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "沖田有帆 著"
+   ],
+   "edition": "",
+   "publisher": "リブレ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビーボーイコミックスデラックス"
+   ]
+  },
+  {
+   "isbn": "9784799780138",
+   "title": "春を抱いていたDaily",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "新田祐克 著"
+   ],
+   "edition": "",
+   "publisher": "リブレ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ビーボーイコミックスデラックス"
+   ]
+  },
+  {
+   "isbn": "9784800018328",
+   "title": "最果てのソルテ 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "水上悟志 著"
+   ],
+   "edition": "",
+   "publisher": "マッグガーデン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BLADE COMICS"
+   ]
+  },
+  {
+   "isbn": "9784800018335",
+   "title": "まもって守護月天!解封の章 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "桜野みねね 著"
+   ],
+   "edition": "",
+   "publisher": "マッグガーデン",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BLADE COMICS"
+   ]
+  },
+  {
+   "isbn": "9784801991194",
+   "title": "聖女じゃないと見捨てたくせに、今さら助けてとか言われてももう無理です! 1",
+   "subtitle": "チートスキルで勝手にダンジョン生活満喫します",
+   "volumeTitle": "",
+   "authors": [
+    "椎山 漫画",
+    "てんてんどんどん 原作"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "BAMBOO COMICS",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784801991200",
+   "title": "令嬢たちはヤンデレの執着愛で幸せに暮らしますアンソロジーコミック",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックスBCf"
+   ]
+  },
+  {
+   "isbn": "9784801991217",
+   "title": "ゴブリンだらけの世界で、俺だけ<チート付与魔術>で自由に生きていく 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "J・ターナー 漫画",
+    "ハーーナ殿下 原作"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックス",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784801991224",
+   "title": "第3王子はスローライフをご所望 9",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "藤島真ノ介 漫画",
+    "yui サウスのサウス 原作"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックス",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784801991231",
+   "title": "帝国宇宙軍所属の俺ですが、未開の惑星に遭難しました。 02",
+   "subtitle": "なんかこの星、魔法とか存在しているんですけど!?",
+   "volumeTitle": "",
+   "authors": [
+    "レルシー 漫画",
+    "ネコミコズッキーニ 原作"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックス",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784801991248",
+   "title": "異世界まったり日記 1",
+   "subtitle": "元伝説の男は女の子たちと静かに暮らしたい",
+   "volumeTitle": "",
+   "authors": [
+    "さとうユーキ 漫画",
+    "フレデリック 原作"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックス",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784801991255",
+   "title": "聞き間違いから始まる異世界開拓 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "かにすき 漫画",
+    "西洋躑躅 原作"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックス",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784801991262",
+   "title": "キスからはじまる異世界ハーレム 5",
+   "subtitle": "一夫多妻の世界に転生したので神が決めた運命の人を探します",
+   "volumeTitle": "",
+   "authors": [
+    "勇人"
+   ],
+   "edition": "",
+   "publisher": "竹書房",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "バンブーコミックス",
+    "異世界BC"
+   ]
+  },
+  {
+   "isbn": "9784803024104",
+   "title": "魔物ってバレたら討伐ですか? 1",
+   "subtitle": "花の魔女のほほえみは勘違いの種を蒔く",
+   "volumeTitle": "",
+   "authors": [
+    "大林ポチ子 漫画",
+    "Mikura 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024111",
+   "title": "二度目はタの付く自由業 01",
+   "subtitle": "逆行社畜は持ち越しチートでリスタート",
+   "volumeTitle": "",
+   "authors": [
+    "田仲千 漫画",
+    "仏ょも 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024128",
+   "title": "3度目の人生は、忘れ去られていた王女様でした 1",
+   "subtitle": "平穏に暮らしたいだけなのに、前世のことはもうウンザリ!",
+   "volumeTitle": "",
+   "authors": [
+    "かじきすい 漫画",
+    "雪 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024135",
+   "title": "聖女の加護を双子の妹に奪われたので旅に出ます 2",
+   "subtitle": "やさしい家族ができるまで",
+   "volumeTitle": "",
+   "authors": [
+    "住もう 漫画",
+    "ななみ 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024142",
+   "title": "使えないと追い出された生活魔法使い、無限の魔力で生活無双 2",
+   "subtitle": "火力役?いいえ、サポート役です",
+   "volumeTitle": "",
+   "authors": [
+    "ノヒト 漫画",
+    "九頭七尾 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024159",
+   "title": "侯爵令嬢アリアレインの追放 2",
+   "subtitle": "the Banishment of Lady Arialaine",
+   "volumeTitle": "",
+   "authors": [
+    "如月にまる 漫画",
+    "しろうるり 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024166",
+   "title": "稲穂くんは偽カノジョのはずなのに 5",
+   "subtitle": "Inaho‐kun is supposed to be a Fake Sweetheart",
+   "volumeTitle": "",
+   "authors": [
+    "とこのま 著"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024173",
+   "title": "もふもふとむくむくと異世界漂流生活 7",
+   "subtitle": "おいしいごはん、かみさま、かぞく付き",
+   "volumeTitle": "",
+   "authors": [
+    "エイタツ 漫画",
+    "しまねこ 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024180",
+   "title": "異世界転移して教師になったが、魔女と恐れられている件 7",
+   "subtitle": "アオイ先生の学園奮闘日誌",
+   "volumeTitle": "",
+   "authors": [
+    "咲良 漫画",
+    "井上みつる 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024197",
+   "title": "贅沢三昧したいのです! VOL.9",
+   "subtitle": "貧乏領地の魔法改革悪役令嬢なんてなりません!",
+   "volumeTitle": "",
+   "authors": [
+    "木虎こん 漫画",
+    "みわかず 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024203",
+   "title": "ヘルモード 15",
+   "subtitle": "やり込み好きのゲーマーは廃設定の異世界で無双する〜はじまりの召喚士",
+   "volumeTitle": "",
+   "authors": [
+    "鉄田猿児 漫画",
+    "ハム男 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784803024210",
+   "title": "生まれた直後に捨てられたけど、前世が大賢者だったので余裕で生きてます 17",
+   "subtitle": "最強赤ちゃん大暴走",
+   "volumeTitle": "",
+   "authors": [
+    "遠田マリモ 漫画",
+    "九頭七尾 原作"
+   ],
+   "edition": "",
+   "publisher": "アース・スターエンターテイメント",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "EARTH STAR COMICS"
+   ]
+  },
+  {
+   "isbn": "9784813034957",
+   "title": "ひとみBIG LOVE",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "山本小鉄子 著"
+   ],
+   "edition": "",
+   "publisher": "大洋図書",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "H&C Comics",
+    "CRAFT SERIES"
+   ]
+  },
+  {
+   "isbn": "9784813034964",
+   "title": "GAPS cosset",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "里つばめ"
+   ],
+   "edition": "",
+   "publisher": "大洋図書",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "H&C Comics",
+    "CRAFT SERIES"
+   ]
+  },
+  {
+   "isbn": "9784813034971",
+   "title": "明日はどっちだ! 13",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "山本小鉄子 著"
+   ],
+   "edition": "",
+   "publisher": "大洋図書",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "H&C Comics",
+    "ihr HertZ Series"
+   ]
+  },
+  {
+   "isbn": "9784813766865",
+   "title": "龍神と許嫁の赤い花印 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "中野まや花 作画",
+    "クレハ 原作"
+   ],
+   "edition": "",
+   "publisher": "スターツ出版",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "noicomi COMICS な2-5"
+   ]
+  },
+  {
+   "isbn": "9784813766872",
+   "title": "無能令嬢の契約結婚 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "九条みに 作画",
+    "香月文香 原作"
+   ],
+   "edition": "",
+   "publisher": "スターツ出版",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "noicomi COMICS く1-5"
+   ]
+  },
+  {
+   "isbn": "9784813766940",
+   "title": "魔王様からは逃げられない 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "佐藤36 著"
+   ],
+   "edition": "",
+   "publisher": "スターツ出版",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ゼライズCOMICS さ2-1"
+   ]
+  },
+  {
+   "isbn": "9784813766957",
+   "title": "かくいう僕らは 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "佐月ハレ 著"
+   ],
+   "edition": "",
+   "publisher": "スターツ出版",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ゼライズCOMICS さ1-2"
+   ]
+  },
+  {
+   "isbn": "9784813766964",
+   "title": "竜崎さんが俺の前だけでデレるリユウ 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "あさつきゆしゃ 著"
+   ],
+   "edition": "",
+   "publisher": "スターツ出版",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ゼライズCOMICS あ1-2"
+   ]
+  },
+  {
+   "isbn": "9784815630812",
+   "title": "「追放村」領主の超開拓 2",
+   "subtitle": "追放者だらけの辺境村がやがて世界に覇権を唱えるようです コミック",
+   "volumeTitle": "",
+   "authors": [
+    "蓮乃フミヤ 漫画",
+    "福山松江 原作"
+   ],
+   "edition": "",
+   "publisher": "SBクリエイティブ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "GAコミック"
+   ]
+  },
+  {
+   "isbn": "9784815634421",
+   "title": "学園の姫攻略始めたら修羅場になってた件 2",
+   "subtitle": "コミック",
+   "volumeTitle": "",
+   "authors": [
+    "汐凪みづき 漫画",
+    "かわいさん 原作"
+   ],
+   "edition": "",
+   "publisher": "SBクリエイティブ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "GAコミック"
+   ]
+  },
+  {
+   "isbn": "9784815634452",
+   "title": "四天王最弱の自立計画 2",
+   "subtitle": "コミック",
+   "volumeTitle": "",
+   "authors": [
+    "小野ミサオ 漫画",
+    "西湖三七三 原作"
+   ],
+   "edition": "",
+   "publisher": "SBクリエイティブ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "GAコミック"
+   ]
+  },
+  {
+   "isbn": "9784815644482",
+   "title": "吸血姫美夕維 3",
+   "subtitle": "コミック",
+   "volumeTitle": "",
+   "authors": [
+    "垣野内成美 漫画",
+    "平野俊弘 原作"
+   ],
+   "edition": "特別版",
+   "publisher": "SBクリエイティブ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "GAコミック",
+    "GAコミックf"
+   ]
+  },
+  {
+   "isbn": "9784815645007",
+   "title": "売られた花嫁は義家族に溺愛される 5",
+   "subtitle": "コミック",
+   "volumeTitle": "",
+   "authors": [
+    "Gyeoni 漫画",
+    "taeso‐jung 原作"
+   ],
+   "edition": "",
+   "publisher": "SBクリエイティブ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "GAコミック",
+    "GAコミックf"
+   ]
+  },
+  {
+   "isbn": "9784815649135",
+   "title": "テムパル〜アイテムの力〜 4",
+   "subtitle": "コミック",
+   "volumeTitle": "",
+   "authors": [
+    "Team Argo 作画",
+    "Monohumbug 脚色"
+   ],
+   "edition": "",
+   "publisher": "SBクリエイティブ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "GAコミック"
+   ]
+  },
+  {
+   "isbn": "9784821112289",
+   "title": "アオハルハラスメント 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "りんりん 著"
+   ],
+   "edition": "",
+   "publisher": "ぶんか社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "RK COMICS",
+    "COMIC Doop'z"
+   ]
+  },
+  {
+   "isbn": "9784821112432",
+   "title": "あやかし妖怪娘 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "海野螢 著"
+   ],
+   "edition": "",
+   "publisher": "ぶんか社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "RK COMICS",
+    "COMIC Doop'z"
+   ]
+  },
+  {
+   "isbn": "9784824019127",
+   "title": "愛に従順なけもの",
+   "subtitle": "The beast tamed by love",
+   "volumeTitle": "",
+   "authors": [
+    "珠海ヨオ 著"
+   ],
+   "edition": "",
+   "publisher": "オーバーラップ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "LiQulle Comics"
+   ]
+  },
+  {
+   "isbn": "9784824019134",
+   "title": "黒山羊くんにはふれちゃダメ",
+   "subtitle": "DON'T GET TOO CLOSE TO KUROYAGI-KUN",
+   "volumeTitle": "",
+   "authors": [
+    "にゑ 著"
+   ],
+   "edition": "",
+   "publisher": "オーバーラップ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "LiQulle Comics"
+   ]
+  },
+  {
+   "isbn": "9784824019141",
+   "title": "地雷系ヘビー級ラバー 2",
+   "subtitle": "Addicted to heavy lover",
+   "volumeTitle": "",
+   "authors": [
+    "滝壺ゼゼラ 著"
+   ],
+   "edition": "",
+   "publisher": "オーバーラップ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "LiQulle Comics"
+   ]
+  },
+  {
+   "isbn": "9784824019158",
+   "title": "地雷系ヘビー級ラバー 2",
+   "subtitle": "Addicted to heavy lover",
+   "volumeTitle": "",
+   "authors": [
+    "滝壺ゼゼラ 著"
+   ],
+   "edition": "特装版",
+   "publisher": "オーバーラップ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "LiQulle Comics"
+   ]
+  },
+  {
+   "isbn": "9784824019172",
+   "title": "絶倫書道家のケダモノSEX 4",
+   "subtitle": "雇い主が朝まで離してくれません",
+   "volumeTitle": "",
+   "authors": [
+    "@R 著"
+   ],
+   "edition": "",
+   "publisher": "オーバーラップ",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Love Parfait Comics"
+   ]
+  },
+  {
+   "isbn": "9784832206656",
+   "title": "恋文と13歳の女優 9",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "じゃが 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "FUZ COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832206663",
+   "title": "魔女は満月に咲く 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "原悠衣 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "FUZ COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832206670",
+   "title": "ミズダコちゃんからは逃げられない! 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "眼亀 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "FUZ COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832206687",
+   "title": "青を踏む 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "柚銀 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "FUZ COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832210547",
+   "title": "ラディカル・ホスピタル 43",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ひらのあゆ 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832210554",
+   "title": "跳べないウサギと神の島 4",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "森永まさと 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832210561",
+   "title": "はらぺこ母娘と元カレ家主 3",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "りおり"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832210578",
+   "title": "新コボちゃん 62",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "植田まさし 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME COMICS"
+   ]
+  },
+  {
+   "isbn": "9784832293410",
+   "title": "ロマンチストは仏頂面してやってくる",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "来栖ハイジ 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "花音コミックス"
+   ]
+  },
+  {
+   "isbn": "9784832293427",
+   "title": "「お前といたい」って言えたなら。",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "鳥田ちず 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "花音コミックス"
+   ]
+  },
+  {
+   "isbn": "9784832293434",
+   "title": "スクイアゲテ、神様",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "しおのこうじ 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "花音コミックス"
+   ]
+  },
+  {
+   "isbn": "9784832297623",
+   "title": "花唄メモワール 8",
+   "subtitle": "HANAUTA MÉMOIRE",
+   "volumeTitle": "",
+   "authors": [
+    "一ノ瀬けい 著"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME KR COMICS",
+    "KIRARA MENU 2212"
+   ]
+  },
+  {
+   "isbn": "9784832297630",
+   "title": "氷舞のアウフギーサー 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "相馬一 作画",
+    "笠間裕之 原作"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME KR COMICS",
+    "KIRARA MENU"
+   ]
+  },
+  {
+   "isbn": "9784832297647",
+   "title": "スチームドリーム 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "絵茶漬け"
+   ],
+   "edition": "",
+   "publisher": "芳文社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "MANGA TIME KR COMICS",
+    "KIRARA MENU"
+   ]
+  },
+  {
+   "isbn": "9784845871551",
+   "title": "#介護ロボットが人類を削減している 上",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "SUEY 著"
+   ],
+   "edition": "",
+   "publisher": "リイド社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ボーダーコミックス"
+   ]
+  },
+  {
+   "isbn": "9784845871568",
+   "title": "皮肉屋魔神と死にたがりの少女 1",
+   "subtitle": "シン・悪魔の辞典",
+   "volumeTitle": "",
+   "authors": [
+    "洋介犬 著"
+   ],
+   "edition": "",
+   "publisher": "リイド社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "ボーダーコミックス"
+   ]
+  },
+  {
+   "isbn": "9784861178245",
+   "title": "ディープ・ブルー・アビス",
+   "subtitle": "Deep blue abyss",
+   "volumeTitle": "",
+   "authors": [
+    "羽月レイ 著"
+   ],
+   "edition": "",
+   "publisher": "文苑堂",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    ".Poika comics"
+   ]
+  },
+  {
+   "isbn": "9784864958318",
+   "title": "愛されないと死亡エンドな転生モブですが、一番避けたい最凶王子に体ごと溺愛されまくってます 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "新薫 著"
+   ],
+   "edition": "",
+   "publisher": "秋水社",
+   "distributor": "大都社",
+   "published": "2026-11",
+   "series": [
+    "DAITO COMICS TLシリーズ"
+   ]
+  },
+  {
+   "isbn": "9784864958325",
+   "title": "資産100億スパダリ和装御曹司は腹黒い獣 4",
+   "subtitle": "イジワルな指遣いから感じる圧倒的快感",
+   "volumeTitle": "",
+   "authors": [
+    "六原ミッカ 著",
+    "さくら蒼 原作"
+   ],
+   "edition": "",
+   "publisher": "秋水社",
+   "distributor": "大都社",
+   "published": "2026-11",
+   "series": [
+    "DAITO COMICS TLシリーズ"
+   ]
+  },
+  {
+   "isbn": "9784866579696",
+   "title": "転生王女は今日も旗を叩き折る 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "玉岡かがり 著",
+    "ビス 原作"
+   ],
+   "edition": "",
+   "publisher": "フロンティアワークス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Arianrose Comics"
+   ]
+  },
+  {
+   "isbn": "9784866755328",
+   "title": "一番街でつかまえて 01",
+   "subtitle": "14歳から始めるぼったくりキャッチ",
+   "volumeTitle": "",
+   "authors": [
+    "田中来田 漫画",
+    "ika30 原作"
+   ],
+   "edition": "",
+   "publisher": "フレックスコミックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "メテオCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784866755335",
+   "title": "追放された回復師は<キャリアアップ>で無双します! Vol.1",
+   "subtitle": "美少女3人だけで、最強パーティーを結成します",
+   "volumeTitle": "",
+   "authors": [
+    "氷鷹さやか 漫画",
+    "yocco 原作"
+   ],
+   "edition": "",
+   "publisher": "フレックスコミックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "メテオCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784866755342",
+   "title": "おっさん勇者は鍛冶屋でスローライフはじめました 6",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ふみおみお 漫画",
+    "延野正行 原作"
+   ],
+   "edition": "",
+   "publisher": "フレックスコミックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "メテオCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784866755359",
+   "title": "理系が恋に落ちたので証明してみた。 21",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "山本アリフレッド 著"
+   ],
+   "edition": "",
+   "publisher": "フレックスコミックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "メテオCOMICS"
+   ]
+  },
+  {
+   "isbn": "9784866755366",
+   "title": "私たちはデキてません! 1",
+   "subtitle": "初夜失敗した元婚約者と王命婚でやり直し",
+   "volumeTitle": "",
+   "authors": [
+    "奈院ゆりえ 漫画",
+    "マチバリ 原作"
+   ],
+   "edition": "",
+   "publisher": "フレックスコミックス",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "POLARIS COMICS"
+   ]
+  },
+  {
+   "isbn": "9784867782743",
+   "title": "部長の夜テクが凄すぎて腰が浮きます疼きます 12",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "大塚あきら 著"
+   ],
+   "edition": "",
+   "publisher": "秋水社",
+   "distributor": "青泉社",
+   "published": "2026-11",
+   "series": [
+    "SHUSUI DIGITAL COMICS TLシリーズ"
+   ]
+  },
+  {
+   "isbn": "9784868052388",
+   "title": "彼の名はマックス。 下",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "瀬川環"
+   ],
+   "edition": "",
+   "publisher": "ヒーローズ",
+   "distributor": "小学館クリエイティブ",
+   "published": "2026-11",
+   "series": [
+    "HCヒーローズコミックス"
+   ]
+  },
+  {
+   "isbn": "9784868052418",
+   "title": "ニワトリ・ファイター 13",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "桜谷シュウ 著"
+   ],
+   "edition": "",
+   "publisher": "ヒーローズ",
+   "distributor": "小学館クリエイティブ",
+   "published": "2026-11",
+   "series": [
+    "HCヒーローズコミックス"
+   ]
+  },
+  {
+   "isbn": "9784868541844",
+   "title": "凡骨新兵のモンスターライフ@COMIC 5",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "北島あずま 漫画",
+    "橋広功 原作"
+   ],
+   "edition": "",
+   "publisher": "TOブックス",
+   "distributor": "",
+   "published": "2026-12",
+   "series": [
+    "コロナ・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784868541851",
+   "title": "転生したら皇帝でした@COMIC 8",
+   "subtitle": "生まれながらの皇帝はこの先生き残れるか",
+   "volumeTitle": "",
+   "authors": [
+    "櫛灘ゐるゑ 漫画",
+    "魔石の硬さ 原作"
+   ],
+   "edition": "",
+   "publisher": "TOブックス",
+   "distributor": "",
+   "published": "2026-12",
+   "series": [
+    "コロナ・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784868541868",
+   "title": "拾った奴隷たちが旅立って早十年、なぜか俺が伝説になっていた@COMIC 2",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "羽鳥ろく 漫画",
+    "AteRa 原作"
+   ],
+   "edition": "",
+   "publisher": "TOブックス",
+   "distributor": "",
+   "published": "2026-12",
+   "series": [
+    "コロナ・コミックス"
+   ]
+  },
+  {
+   "isbn": "9784892194726",
+   "title": "聖女の姉が棄てた元婚約者に嫁いだら、蕩けるほどの溺愛が待っていました 1",
+   "subtitle": "",
+   "volumeTitle": "",
+   "authors": [
+    "ねむたいが 漫画",
+    "瑪々子 原作"
+   ],
+   "edition": "",
+   "publisher": "風濤社",
+   "distributor": "",
+   "published": "2026-11",
+   "series": [
+    "Eylie comics"
+   ]
+  }
+ ]
+}

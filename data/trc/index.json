@@ -1,0 +1,27 @@
+{
+ "formatVersion": 1,
+ "source": "TRC 新刊図書オープンデータ（https://www.trc.co.jp/trc_opendata/）",
+ "note": "TRC が毎週作る新刊の書誌のうち、漫画と見られるものだけ。出版年月まで（日はない）。",
+ "weeks": [
+  {
+   "week": "2026-10-31",
+   "path": "weeks/20261031.json",
+   "count": 144
+  },
+  {
+   "week": "2026-11-07",
+   "path": "weeks/20261107.json",
+   "count": 254
+  },
+  {
+   "week": "2026-11-14",
+   "path": "weeks/20261114.json",
+   "count": 337
+  },
+  {
+   "week": "2026-11-21",
+   "path": "weeks/20261121.json",
+   "count": 182
+  }
+ ]
+}

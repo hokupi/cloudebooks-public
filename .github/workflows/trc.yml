@@ -1,0 +1,38 @@
+# TRC 新刊図書オープンデータを週 1 回取ってためる（scripts/trc_update.py）。
+# TRC は毎週土曜日に新しい週を出し、4 週間分だけ置く。取り逃がしても次の回で拾えるよう、土曜日と月曜日に動かす。
+name: TRC の新刊をためる
+
+on:
+  schedule:
+    # 土曜日と月曜日の 12:00（日本時間）。cron は UTC。
+    - cron: "0 3 * * 1,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trc
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: TRC から取って JSON を作る
+        run: python3 -I scripts/trc_update.py
+
+      - name: 変わっていたらコミットする
+        run: |
+          git add data/trc
+          if git diff --cached --quiet; then
+            echo "新しい週はなかった"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "TRC の新刊をためる（$(date -u +%Y-%m-%d)）"
+          git push
